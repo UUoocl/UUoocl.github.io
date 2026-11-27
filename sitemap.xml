@@ -4,7 +4,7 @@
         
         <url>
             <loc>/404/</loc>
-            <lastmod>2026-10-24T23:56:03.937Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.003Z</lastmod>
         </url>
         
     
@@ -21,6 +21,13 @@
     
         
         <url>
+            <loc>/chataigne/keynote/</loc>
+            <lastmod>2026-11-27T21:39:49.056Z</lastmod>
+        </url>
+        
+    
+        
+        <url>
             <loc>/publishing-slides/</loc>
             <lastmod>2026-10-05T01:14:01.449Z</lastmod>
         </url>
@@ -29,70 +36,70 @@
         
         <url>
             <loc>/slides/Test-Deck/dist/css/theme/README/</loc>
-            <lastmod>2026-10-24T23:56:03.939Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.006Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/chalkboard/README/</loc>
-            <lastmod>2026-10-24T23:56:03.953Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.027Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/chart/README/</loc>
-            <lastmod>2026-10-24T23:56:03.954Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.027Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/customcontrols/README/</loc>
-            <lastmod>2026-10-24T23:56:03.955Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.028Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/katex/dist/README/</loc>
-            <lastmod>2026-10-24T23:56:03.961Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.037Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/mathjax/CONTRIBUTING/</loc>
-            <lastmod>2026-10-24T23:56:03.978Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.058Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/mathjax/README/</loc>
-            <lastmod>2026-10-24T23:56:03.978Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.058Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/menu/CONTRIBUTING/</loc>
-            <lastmod>2026-10-24T23:56:04.012Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.107Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/menu/README/</loc>
-            <lastmod>2026-10-24T23:56:04.012Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.107Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/output_dir/CLAUDE/</loc>
-            <lastmod>2026-10-24T23:56:04.027Z</lastmod>
+            <lastmod>2026-11-27T21:40:46.128Z</lastmod>
         </url>
         
     
