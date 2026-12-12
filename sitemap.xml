@@ -4,7 +4,7 @@
         
         <url>
             <loc>/404/</loc>
-            <lastmod>2026-12-12T18:08:31.686Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.213Z</lastmod>
         </url>
         
     
@@ -14,8 +14,22 @@
     
         
         <url>
+            <loc>/chataigne/ajazz/</loc>
+            <lastmod>2026-12-12T18:27:14.852Z</lastmod>
+        </url>
+        
+    
+        
+        <url>
             <loc>/chataigne/base/</loc>
             <lastmod>2026-12-12T18:08:14.799Z</lastmod>
+        </url>
+        
+    
+        
+        <url>
+            <loc>/chataigne/obs-connect/</loc>
+            <lastmod>2026-12-12T18:46:42.165Z</lastmod>
         </url>
         
     
@@ -35,6 +49,13 @@
     
         
         <url>
+            <loc>/obs-cables-gl-ops/</loc>
+            <lastmod>2026-12-12T18:13:18.018Z</lastmod>
+        </url>
+        
+    
+        
+        <url>
             <loc>/publishing-slides/</loc>
             <lastmod>2026-10-05T01:14:01.449Z</lastmod>
         </url>
@@ -49,71 +70,78 @@
     
         
         <url>
+            <loc>/untitled-5/</loc>
+            <lastmod>2026-12-12T18:18:31.565Z</lastmod>
+        </url>
+        
+    
+        
+        <url>
             <loc>/slides/Test-Deck/dist/css/theme/README/</loc>
-            <lastmod>2026-12-12T18:08:31.691Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.219Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/chalkboard/README/</loc>
-            <lastmod>2026-12-12T18:08:31.715Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.242Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/chart/README/</loc>
-            <lastmod>2026-12-12T18:08:31.716Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.244Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/customcontrols/README/</loc>
-            <lastmod>2026-12-12T18:08:31.717Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.245Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/katex/dist/README/</loc>
-            <lastmod>2026-12-12T18:08:31.727Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.254Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/mathjax/CONTRIBUTING/</loc>
-            <lastmod>2026-12-12T18:08:31.751Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.280Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/math/mathjax/README/</loc>
-            <lastmod>2026-12-12T18:08:31.751Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.280Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/menu/CONTRIBUTING/</loc>
-            <lastmod>2026-12-12T18:08:31.807Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.338Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/Test-Deck/plugin/menu/README/</loc>
-            <lastmod>2026-12-12T18:08:31.807Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.338Z</lastmod>
         </url>
         
     
         
         <url>
             <loc>/slides/output_dir/CLAUDE/</loc>
-            <lastmod>2026-12-12T18:08:31.830Z</lastmod>
+            <lastmod>2026-12-12T18:47:20.363Z</lastmod>
         </url>
         
     
