@@ -1,8 +1,8 @@
 ---
-{"dg-publish":true,"dg-path":"Chataigne/Base","permalink":"/chataigne/base/","title":"Keynote Community Module","tags":["chataigne"],"noteIcon":null,"created":"2026-12-12T12:12:07.889-05:00","updated":"2026-12-12T12:59:04.775-05:00","dg-note-properties":{"status":"draft","tags":["chataigne"],"title":"Keynote Community Module"}}
+{"dg-publish":true,"dg-path":"Chataigne/Base","permalink":"/chataigne/base/","title":"Keynote Community Module","tags":["chataigne"],"noteIcon":null,"created":"2026-12-12T12:12:07.889-05:00","updated":"2026-12-12T13:08:14.799-05:00","dg-note-properties":{"status":"draft","tags":["chataigne"],"title":"Keynote Community Module"}}
 ---
 
-
+Base Page
 
 
 ```base
