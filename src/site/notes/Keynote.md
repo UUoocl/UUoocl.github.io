@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Chataigne/Keynote","permalink":"/chataigne/keynote/","title":"Keynote Community Module","tags":["chataigne"],"noteIcon":null,"created":"2026-11-27T16:36:59.942-05:00","updated":"2026-11-27T20:41:24.958-05:00","dg-note-properties":{"status":"draft","tags":["chataigne"],"title":"Keynote Community Module"}}
+{"dg-publish":true,"dg-path":"Chataigne/Keynote","permalink":"/chataigne/keynote/","title":"Keynote Community Module","tags":["chataigne"],"noteIcon":null,"created":"2026-11-27T16:36:59.942-05:00","updated":"2026-12-12T22:19:33.114-05:00","dg-note-properties":{"status":"draft","tags":["chataigne"],"title":"Keynote Community Module"}}
 ---
 
 The [Chataigne](https://benjamin.kuperberg.fr/chataigne/en) Keynote Community Modules are created to control Keynote slides and  process tags embedded in slides. 
