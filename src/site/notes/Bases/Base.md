@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"dg-path":"Chataigne/Base","permalink":"/chataigne/base/","tags":["chataigne"],"noteIcon":null,"created":"2026-12-12T12:12:07.889-05:00","updated":"2026-12-12T22:19:01.011-05:00","dg-note-properties":{"status":"draft","tags":["chataigne"],"title":null}}
+{"dg-publish":true,"dg-path":"Base","permalink":"/base/","noteIcon":null,"created":"2026-12-12T12:12:07.889-05:00","updated":"2026-12-12T22:24:11.912-05:00","dg-note-properties":{"status":"draft","tags":null,"title":null}}
 ---
 
 Base Page
